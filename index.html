@@ -1,65 +1,386 @@
 
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Creative Portfolio</title>
+
+    <meta name="description"
+        content="AURA Creative Studio creates beautiful digital experiences, websites and brand identities.">
+
+    <title>AURA Studio | Creative Digital Agency</title>
 
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <nav>
-        <div class="logo">MyPortfolio.</div>
+    <!-- NAVIGATION -->
 
-        <div class="nav-links">
-            <a href="#home">Home</a>
-            <a href="#skills">Skills</a>
+    <header class="header">
+        <nav class="navbar">
+
+            <a href="#home" class="logo">
+                AURA<span>.</span>
+            </a>
+
+            <button class="menu-toggle" id="menuToggle"
+                aria-label="Toggle navigation"
+                aria-expanded="false">
+                ☰
+            </button>
+
+            <div class="nav-links" id="navLinks">
+                <a href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#services">Services</a>
+                <a href="#work">Our Work</a>
+                <a href="#contact" class="mobile-contact">Contact</a>
+            </div>
+
+            <a href="#contact" class="nav-button">
+                Let's Talk ↗
+            </a>
+
+        </nav>
+    </header>
+
+
+    <!-- HERO SECTION -->
+
+    <main>
+
+        <section class="hero section-padding" id="home">
+
+            <div class="hero-content reveal">
+
+                <div class="eyebrow">
+                    <span class="eyebrow-dot"></span>
+                    INDEPENDENT CREATIVE STUDIO
+                </div>
+
+                <h1>
+                    We create
+                    <span>digital</span>
+                    experiences
+                    that matter.
+                </h1>
+
+                <p class="hero-description">
+                    Thoughtful design meets creative technology.
+                    We build beautiful digital experiences
+                    that help ideas become reality.
+                </p>
+
+                <div class="hero-actions">
+
+                    <a href="#work" class="button button-dark">
+                        Explore Our Work <span>↗</span>
+                    </a>
+
+                    <a href="#about" class="text-link">
+                        Discover our story →
+                    </a>
+
+                </div>
+
+                <div class="hero-bottom">
+                    <span>DESIGN WITH PURPOSE.</span>
+                    <span>CREATE WITH PASSION.</span>
+                </div>
+
+            </div>
+
+
+            <div class="hero-visual reveal">
+
+                <img
+                    src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1200"
+                    alt="Beautiful modern creative workspace">
+
+                <div class="floating-note">
+                    <span class="note-icon">✳</span>
+                    <div>
+                        <strong>Ideas into reality</strong>
+                        <small>Creativity without limits.</small>
+                    </div>
+                </div>
+
+                <div class="visual-number">
+                    EST. 2026
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- ABOUT SECTION -->
+
+        <section class="about section-padding" id="about">
+
+            <div class="about-label reveal">
+                <span>01 / ABOUT US</span>
+                <span>CREATIVITY • DESIGN • INNOVATION</span>
+            </div>
+
+            <div class="about-content reveal">
+
+                <h2>
+                    Good design is
+                    <span>not just seen.</span>
+                    It's experienced.
+                </h2>
+
+                <div class="about-description">
+                    <p>
+                        We are a creative studio passionate about
+                        combining design, technology and imagination.
+                    </p>
+
+                    <p>
+                        Our approach is simple: create meaningful
+                        digital experiences that look beautiful,
+                        work seamlessly and leave a lasting impression.
+                    </p>
+
+                    <a href="#services" class="text-link">
+                        What we believe in →
+                    </a>
+                </div>
+
+            </div>
+
+            <div class="about-image reveal">
+                <img
+                    src="https://images.unsplash.com/photo-1497366811353-6870744d04b2?w=1500"
+                    alt="Minimalist creative office interior">
+            </div>
+
+        </section>
+
+
+        <!-- SERVICES SECTION -->
+
+        <section class="services section-padding" id="services">
+
+            <div class="section-heading reveal">
+
+                <div>
+                    <span class="section-label">02 / WHAT WE DO</span>
+                    <h2>Ideas meet <span>execution.</span></h2>
+                </div>
+
+                <p>
+                    We turn ambitious ideas into thoughtful,
+                    practical and beautiful digital solutions.
+                </p>
+
+            </div>
+
+
+            <div class="services-grid">
+
+                <article class="service-card reveal">
+
+                    <div class="service-top">
+                        <span class="service-icon">✳</span>
+                        <span>01</span>
+                    </div>
+
+                    <h3>Web Design</h3>
+
+                    <p>
+                        Beautiful, intuitive and modern interfaces
+                        designed to make every interaction meaningful.
+                    </p>
+
+                    <span class="service-arrow">↗</span>
+
+                </article>
+
+
+                <article class="service-card featured reveal">
+
+                    <div class="service-top">
+                        <span class="service-icon">◈</span>
+                        <span>02</span>
+                    </div>
+
+                    <h3>Development</h3>
+
+                    <p>
+                        Transforming creative designs into responsive,
+                        functional and reliable digital experiences.
+                    </p>
+
+                    <span class="service-arrow">↗</span>
+
+                </article>
+
+
+                <article class="service-card reveal">
+
+                    <div class="service-top">
+                        <span class="service-icon">✿</span>
+                        <span>03</span>
+                    </div>
+
+                    <h3>Brand Identity</h3>
+
+                    <p>
+                        Building distinctive visual identities
+                        that communicate personality and purpose.
+                    </p>
+
+                    <span class="service-arrow">↗</span>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- PROJECT SECTION -->
+
+        <section class="work section-padding" id="work">
+
+            <div class="section-heading reveal">
+
+                <div>
+                    <span class="section-label">03 / SELECTED WORK</span>
+                    <h2>Made with <span>intention.</span></h2>
+                </div>
+
+                <p>
+                    A collection of creative concepts,
+                    thoughtful designs and digital inspiration.
+                </p>
+
+            </div>
+
+
+            <div class="projects-grid">
+
+                <article class="project-card project-large reveal">
+
+                    <div class="project-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?w=1200"
+                            alt="Elegant interior design project">
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>Casa Living</h3>
+                            <p>Interior Design / Website Concept</p>
+                        </div>
+                        <span>↗</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card project-small reveal">
+
+                    <div class="project-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=900"
+                            alt="Minimal fashion product photography">
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>Forma Studio</h3>
+                            <p>Fashion / Branding Concept</p>
+                        </div>
+                        <span>↗</span>
+                    </div>
+
+                </article>
+
+
+                <article class="project-card project-small reveal">
+
+                    <div class="project-image">
+                        <img
+                            src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=900"
+                            alt="Modern workspace">
+                    </div>
+
+                    <div class="project-info">
+                        <div>
+                            <h3>Space & Co.</h3>
+                            <p>Creative Workspace / Web Design</p>
+                        </div>
+                        <span>↗</span>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
+
+
+        <!-- CONTACT SECTION -->
+
+        <section class="contact section-padding" id="contact">
+
+            <div class="contact-inner reveal">
+
+                <span class="section-label">04 / LET'S CONNECT</span>
+
+                <h2>
+                    Have an idea?
+                    <span>Let's make it happen.</span>
+                </h2>
+
+                <p>
+                    Great things begin with a conversation.
+                    Tell us what you're thinking.
+                </p>
+
+                <a href="mailto:hello@aurastudio.com"
+                    class="button button-light">
+                    Start a Conversation ↗
+                </a>
+
+            </div>
+
+            <div class="contact-decoration">A.</div>
+
+        </section>
+
+    </main>
+
+
+    <!-- FOOTER -->
+
+    <footer class="footer">
+
+        <a href="#home" class="logo footer-logo">
+            AURA<span>.</span>
+        </a>
+
+        <p>Creating meaningful digital experiences.</p>
+
+        <div class="footer-links">
+            <a href="#home">Instagram</a>
+            <a href="#work">Projects</a>
             <a href="#contact">Contact</a>
         </div>
-    </nav>
 
-    <section class="hero" id="home">
+        <p class="copyright">
+            © 2026 AURA Studio. All rights reserved.
+        </p>
 
-        <div class="hero-text">
-            <h3>Hello, I'm a Developer 👋</h3>
-
-            <h1>
-                Creating <span>Digital</span>
-                Experiences.
-            </h1>
-
-            <p>
-                I'm a passionate learner exploring web development.
-                I love creating beautiful and user-friendly websites.
-            </p>
-
-            <button id="exploreBtn">Explore My Skills →</button>
-        </div>
-
-        <div class="profile-card">
-            💻
-        </div>
-
-    </section>
-
-    <section class="skills" id="skills">
-        <h2>What I'm Learning</h2>
-
-        <div class="skill-container">
-            <div class="skill">HTML5</div>
-            <div class="skill">CSS3</div>
-            <div class="skill">JavaScript</div>
-            <div class="skill">Git</div>
-            <div class="skill">GitHub</div>
-        </div>
-    </section>
-
-    <footer id="contact">
-        <p>© 2026 My Portfolio | Built with ❤️</p>
     </footer>
 
+
     <script src="script.js"></script>
+
 </body>
 </html>

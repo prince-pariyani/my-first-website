@@ -95,3 +95,7 @@ document.addEventListener("click", function (event) {
     }
 
 });
+
+function toggleDarkMode() {
+    document.body.classList.toggle("dark");
+}

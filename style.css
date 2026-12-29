@@ -874,3 +874,13 @@ img {
     }
 
 }
+
+body.dark {
+    background-color: #171717;
+    color: white;
+}
+
+button {
+    padding: 10px 20px;
+    cursor: pointer;
+}
